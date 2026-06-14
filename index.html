@@ -14,6 +14,10 @@
         <!-- Header -->
         <header>
             <h1>🌤 Weather Dashboard</h1>
+
+            <button id="theme-btn">
+                🌙 Dark Mode
+            </button>
         </header>
 
         <!-- Search Section -->
@@ -29,7 +33,20 @@
                 Search
             </button>
 
+            <button id="location-btn">
+                📍 Use My Location
+            </button>
+
         </section>
+
+        <!-- Loading Spinner -->
+        <div id="loader">
+
+             <div class="loader"></div>
+
+              <p>Loading Weather...</p>
+
+        </div>
 
         <!-- Current Weather -->
         <section class="weather-card">
@@ -86,7 +103,12 @@
 
             <h2>5-Day Forecast</h2>
 
-            <div class="forecast-cards" id ="forecast-cards">
+            <div
+                class="forecast-cards"
+                id="forecast-cards"
+            >
+
+                <!-- Dynamic Forecast Cards Will Be Added Here -->
 
                 <div class="forecast-card">
                     <h3>Mon</h3>
@@ -127,7 +149,10 @@
 
             <h2>Recent Searches</h2>
 
-            <div class="search-history">
+            <div
+                class="search-history"
+                id="search-history"
+            >
                 <button>Delhi</button>
                 <button>Mumbai</button>
                 <button>Hyderabad</button>
